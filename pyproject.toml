@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "university-policy-assistant"
+version = "1.0.0"
+description = "Local PDF question answering with Qwen, LangChain, Chroma and Streamlit"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "Rimil Murmu"}]
+requires-python = ">=3.11,<3.13"
+dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/Rimi1-8/university-policy-rag-assistant"
+Documentation = "https://github.com/Rimi1-8/university-policy-rag-assistant#readme"
+Issues = "https://github.com/Rimi1-8/university-policy-rag-assistant/issues"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.in"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"

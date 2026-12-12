@@ -1,0 +1,42 @@
+# Python and local development
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+htmlcov/
+coverage.xml
+junit.xml
+
+# Configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials*.json
+
+# Models, runtimes, downloads, OCR caches, and generated output
+models/
+runtime/
+cache/
+downloads/
+evaluation/results/
+*.log
+
+# Private document data; publish only a safe metadata template
+data/*
+!data/metadata.example.json
+*.pdf
+!tests/fixtures/sample_policy.pdf
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
